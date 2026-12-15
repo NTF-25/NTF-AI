@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="NTF AI - आपका Personal AI Assistant">
+  <link rel="manifest" href="/static/manifest.json">
+  <link rel="stylesheet" href="/static/style.css">
+  <title>NTF AI — Personal Assistant</title>
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand"><div class="logo">NTF</div><div><h1>NTF AI</h1><p>आपका Personal Assistant</p></div></div>
+      <div class="status"><span class="dot"></span><span id="statusText">कनेक्ट हो रहा है...</span></div>
+    </header>
+
+    <section class="welcome" id="welcome">
+      <div class="orb">✦</div>
+      <h2>नमस्ते! मैं NTF AI हूँ।</h2>
+      <p>आज मैं आपकी क्या मदद कर सकता हूँ?</p>
+      <div class="suggestions">
+        <button class="suggestion">मेरे लिए एक प्रोफेशनल ईमेल लिखो</button>
+        <button class="suggestion">आज का काम प्लान करने में मदद करो</button>
+        <button class="suggestion">OBS की हल्की सेटिंग समझाओ</button>
+      </div>
+    </section>
+
+    <section class="chat" id="chat" aria-live="polite"></section>
+
+    <div class="composer-wrap">
+      <div class="tools">
+        <button id="micBtn" class="tool" title="बोलकर लिखें" aria-label="माइक">🎙️</button>
+        <span id="voiceHint">माइक के लिए Chrome में अनुमति दें</span>
+        <button id="clearBtn" class="clear">नई चैट</button>
+      </div>
+      <form id="chatForm" class="composer">
+        <textarea id="messageInput" rows="1" placeholder="NTF AI से कुछ भी पूछें..." required></textarea>
+        <button id="sendBtn" class="send" type="submit" aria-label="भेजें">➤</button>
+      </form>
+      <p class="footnote">NTF AI गलतियां कर सकता है। जरूरी जानकारी जांच लें।</p>
+    </div>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
